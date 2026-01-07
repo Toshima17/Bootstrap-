@@ -1,0 +1,166 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", serif;
+}
+/* when we have to set any picture to the background */
+/* when we have to set any div height to whole page /viewport height then use height:100vh */
+/* using background-size:cover ; bcs its height and width completely cover the container) */
+.main_box{
+   background-image:url(villageLife.jpg);
+   background-attachment: scroll;
+   background-repeat: no-repeat;
+   background-size: cover;
+   height: 300vh;
+
+}
+
+.btn_one i{
+     width:30px;
+     height:24px;
+    display:inline-block ;
+    text-align: top;
+    background-color: white;
+    font-size:30px ;
+    font-weight: 700;
+    position:absolute;
+    cursor: pointer;
+    transition: all 0.3s linear;
+    
+}
+.sidebar_menu{
+    background-color: rgba(255, 255, 255, 0.977);
+    z-index: 100;
+    position: absolute;
+    height: 100vh;
+    width: 300px;
+    box-shadow: 3px 0 5px rgba(17, 5, 5, 0.5);
+    left:-300px ;
+    transition: all 0.3 linear;
+    top: 0;
+}
+.sidebar_menu .logo{
+    position: absolute;
+    width: 100%;
+    line-height: 60px;
+    box-shadow: 0 2px 4px rgba(255,255,255, 0.5);
+    height: 60px;
+}
+.sidebar_menu .logo a{
+    text-decoration: none;
+    position: absolute;
+    color: rgb(11, 172, 5);
+    left: 50px;
+    font-size: 30px;
+    line-height: 60px;
+    font-weight: 700;
+    left: 14px;
+    
+}
+.sidebar_menu .btn_two i{
+    position: absolute;
+    color: rgb(117, 107, 107);
+    font-size: 30px;
+    left: 250px;
+    opacity: 0;
+    top: 17px;
+    transition: all 0.3 linear;
+    
+}
+.sidebar_menu .menu{
+    position: absolute;
+    width: 100%;
+    top: 80px;
+}
+.sidebar_menu .menu li{
+    margin-top: 6px;
+    padding: 14px 20px;
+}
+.sidebar_menu .menu i{
+    color: rgb(23, 214, 6);
+    text-decoration: none;
+    font-size: 20px;
+}
+.sidebar_menu .menu a{
+    text-decoration: none;
+    font-size: 20px;
+}
+.sidebar_menu .menu i{
+    padding-right:8px ;
+    /* margin:8px ; */
+}
+.sidebar_menu .social_media{
+    position: absolute;
+    bottom: 6%;
+    left: 15%;
+}
+.sidebar_menu .social_media ul i {
+    color: rgb(20, 4, 4);
+    opacity: 0.5;
+    padding: 0 5px;
+}
+/* if we a to make something invisible in our screen 
+set display:none; uske liye jo space reserved hogi wo hat jaegi */
+#check{
+    display: none;
+}
+.sidebar_menu .menu li:hover{
+   cursor: pointer;
+   box-shadow: 0 0 4px rgba(255,255,255, 0.5);
+}
+/* no changes occurs bcs there is a two layes changes will occurs in first layer
+which are invisible to us */
+.btn_one i :hover{
+    
+    font-size: 8px;
+}
+.btn_two i:hover{
+    font-size: 35px;
+    cursor: pointer;
+}
+.sidebar_menu .social_media i:hover{
+    opacity: 1;
+    cursor: pointer;
+    transform: scale(1.5);
+}
+/* !!IMPORTANT//~ sibling combinator */
+#check:checked ~ .sidebar_menu{
+    left:0;
+}
+#check:checked ~ .btn_one i{
+    opacity: 0;
+}
+#check:checked ~ .sidebar_menu .btn_two i{
+    opacity: 1;
+}
+.container{
+    background-color: rgba(255, 255, 255, 0.5);
+    font-size:20px;
+    height: 300vh;
+    position:absolute;
+    /* /* left:10vh; */
+    top: 10vh;
+    right: 10vh;
+    bottom: 10vh; 
+}
+.container div{
+    
+    text-align: center;
+    position:relative;
+} 
+.container h2{
+    
+    background-color: rgb(23, 214, 6);
+    display: inline-block;
+   
+}
+.container p{
+    font-size: larger;
+    font-weight: 500;
+    line-height: 35px;
+    margin-top: 15px;
+}
+.card{
+    margin-top: 10px;
+    
+}
